@@ -1,0 +1,5 @@
+C:/Users/Stas/source/repos/Database/build/CMakeFiles/edit_cache.dir
+C:/Users/Stas/source/repos/Database/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Stas/source/repos/Database/build/Database/CMakeFiles/Database.dir
+C:/Users/Stas/source/repos/Database/build/Database/CMakeFiles/edit_cache.dir
+C:/Users/Stas/source/repos/Database/build/Database/CMakeFiles/rebuild_cache.dir

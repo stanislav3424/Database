@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Stas/source/repos/Database/build/cmake_install.cmake",
+		"C:/Users/Stas/source/repos/Database/build/Database/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
